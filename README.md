@@ -40,7 +40,7 @@
 
 | Project | Description | Tech Stack |
 |---|---|---|
-| 🧠 **[LLM Functional Valence](https://github.com/darryll-git/llm-functional-valence)** | Publication-grade research framework investigating functional valence in language models through behavioral choice, zero-leakage linear probing, and causal activation steering (WBS Measuring Digital Minds). | Python 3.12, PyTorch, `uv`, OpenRouter, SQLite WAL |
+| 🧠 **[LLM Functional Valence](https://github.com/darryll-git/llm-functional-valence)** | Independent open-source pipeline investigating functional valence in language models through behavioral choice, zero-leakage linear probing, and causal activation steering — inspired by Berg & Kaiser (2026), not affiliated with Dr. Kaiser's group. | Python 3.12, PyTorch, `uv`, OpenRouter, SQLite WAL |
 | ⚙️ **[Resource Scheduling Optimizer](https://github.com/darryll-git/The-Intelligent-Resource-Scheduling-Optimizer)** | Production clinical resource scheduling & shift optimization engine powered by deterministic constraint programming and automated ETL. | Python, Google OR-Tools, FastAPI, Docker |
 | 📈 **[Quant: Algorithmic Backtesting Terminal](https://github.com/darryll-git/Quant)** | High-performance quantitative trading workspace with in-browser Monaco code editor, TradingView charts, and vectorized Python backtesting engine. | React, TypeScript, FastAPI, PyArrow, SSE |
 | 🩻 **[AI Chest X-Ray Analyzer](https://github.com/darryll-git/xray-report)** | Automated radiological reporting and abnormality detection powered by Vision LLMs and multimodal ML. | Python, Groq Vision, ML, FastAPI |
