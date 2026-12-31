@@ -52,5 +52,5 @@
 <p align="center">
   💬 Open to discussions in <b>Mechanistic Interpretability, AI Safety, or Quantitative Decision Systems</b>!  
   <br>
-  📫 Reach me directly at: <a href="mailto:darryllfonseca@gmail.com"><b>darryllfonseca@gmail.com</b></a>
+  📫 Reach me directly at: <a href="mailto:darryllfonseca2@gmail.com"><b>darryllfonseca2@gmail.com</b></a>
 </p>
