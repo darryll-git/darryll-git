@@ -14,7 +14,7 @@
   <a href="https://huggingface.co/datasets/darryll/ai-social-comparison-and-circuitaudit">
     <img src="https://img.shields.io/badge/Hugging%20Face-Dataset-FFD21E?logo=huggingface&logoColor=black" alt="Hugging Face Dataset"/>
   </a>
-  <a href="mailto:darryllfonseca@gmail.com">
+  <a href="mailto:darryllfonseca2@gmail.com">
     <img src="https://img.shields.io/badge/Email-Get%20in%20Touch-D14836?logo=gmail&logoColor=white" alt="Email"/>
   </a>
 </p>
